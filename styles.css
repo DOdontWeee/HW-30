@@ -1,7 +1,7 @@
 .box {
   width: 100px;
   height: 100px;
-  animation: moveSquare 3s infinite , changeColor 4s infinite;
+  animation: moveSquare 4s infinite , changeColor 4s infinite;
 }
 @keyframes moveSquare {
   0% {
